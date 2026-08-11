@@ -1,6 +1,6 @@
 # Hi, I'm Chetan Sharma 👋
 
-### Senior React Native Developer | Mobile Architect | AI/ML Enthusiast
+### Team Lead React Native Developer | Mobile Architect | AI/ML Enthusiast
 
 I'm a mobile engineer with **9+ years of professional mobile development experience** and **7+ years of React Native experience**, focused on building scalable, performant, and maintainable iOS and Android applications.
 
