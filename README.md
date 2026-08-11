@@ -173,6 +173,43 @@ Worked on areas including:
 
 ---
 
+## 📱 Selected Apps
+
+### OrisHubHealth
+
+Healthcare mobile application.
+
+* **iOS:** [App Store](https://apps.apple.com/in/app/orishubhealth/id6767184678)
+* **Android:** N/A
+
+### KulturPass DE
+
+Cultural benefits and ticketing mobile application.
+
+* **iOS:** [Not Maintaining] [App Store](https://apps.apple.com/in/app/kulturpass-de/id6446174970)
+* **Android:** [Not Maintaining] [Google Play](https://play.google.com/store/apps/details?id=de.bkm.kulturpass)
+
+### TinyView – Comic Reader
+
+Comic reading mobile application.
+
+* **iOS:** [App Store](https://apps.apple.com/in/app/tinyview-comics/id1478702420)
+* **Android:** [Google Play](https://play.google.com/store/search?q=tinyview&c=apps)
+
+### Keap
+
+CRM and business management mobile application.
+
+* **iOS:** [App Store](https://apps.apple.com/in/app/keap-mobile/id1421097870)
+* **Android:** [Google Play](https://play.google.com/store/search?q=keap&c=apps)
+
+### Thryv Pay
+
+Mobile payment application.
+
+* **iOS:** [App Store](https://apps.apple.com/us/app/thryvpay/id1554576474)
+* **Android:** [Google Play](https://play.google.com/store/apps/details?id=com.thryv.thryvpay&hl=en)
+
 ## 🤖 Currently Learning
 
 I'm actively expanding my skills beyond mobile development into:
