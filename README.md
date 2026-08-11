@@ -6,6 +6,10 @@ I'm a mobile engineer with **9+ years of professional mobile development experie
 
 I enjoy solving complex engineering problems, improving application performance, designing scalable architectures, and mentoring developers. I'm also currently expanding my expertise in **AI, Machine Learning, and Generative AI**.
 
+#### Portfolio - https://chetan-portfolio-lilac.vercel.app/
+
+#### AI and ML Portfolio - https://www.mygreatlearning.com/eportfolio/chetan-sharma8
+
 ---
 
 ## 🚀 About Me
